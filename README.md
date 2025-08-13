@@ -20,10 +20,7 @@ Este proyecto fue desarrollado como parte de mi práctica personal para aplicar 
 
 ## 🛠️ Tecnologías utilizadas
 
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
+- vue
 - Git & GitHub
 
 ## 📁 Estructura del proyecto
@@ -33,6 +30,20 @@ Este proyecto fue desarrollado como parte de mi práctica personal para aplicar 
 
 ```bash
 git clone git@github.com:isato12/Ferch-especialista-en-u-as.git
+
+
+## 🤝 Contribuciones
+
+Este proyecto está abierto a sugerencias y mejoras. Si deseas contribuir:
+
+1. Haz un fork del repositorio
+2. Crea una rama con tu mejora (`git checkout -b mejora-nueva`)
+3. Haz commit de tus cambios (`git commit -m 'Agrega nueva funcionalidad'`)
+4. Haz push a tu rama (`git push origin mejora-nueva`)
+5. Abre un Pull Request
+
+Toda contribución será revisada con gusto.
+
 
 🧪 Estado del proyecto
 
