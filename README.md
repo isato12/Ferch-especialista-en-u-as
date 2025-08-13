@@ -1,10 +1,45 @@
 HEAD
-# Vue 3 + Vite
+# Ferch - Especialista en Uñas 💅
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Este proyecto fue desarrollado como parte de mi práctica personal para aplicar y fortalecer habilidades en desarrollo web. El objetivo es crear una página moderna, responsiva y funcional para **Ferch**, una especialista en uñas, destacando diseño visual, estructura semántica y experiencia de usuario.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 🧠 Objetivo del proyecto
 
-# Ferch-especialista-en-u-as
-Pagina web con vue 
+- Aplicar conocimientos en HTML, CSS y JavaScript
+- Practicar diseño responsivo y estructuración de contenido
+- Simular un sitio profesional para una emprendedora del sector estético
+- Integrar buenas prácticas de organización de archivos y control de versiones
 
+## 🚀 Características
+
+- Página principal con presentación de servicios
+- Galería visual de trabajos realizados
+- Formulario de contacto funcional (simulado)
+- Diseño adaptado a dispositivos móviles
+- Enlaces a redes sociales
+
+## 🛠️ Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Git & GitHub
+
+## 📁 Estructura del proyecto
+
+
+## 📌 Clonar el repositorio
+
+```bash
+git clone git@github.com:isato12/Ferch-especialista-en-u-as.git
+
+🧪 Estado del proyecto
+
+✅ En desarrollo activo 
+🧠 Enfocado en práctica técnica y mejora continua 
+📌 Próximas mejoras: validación de formularios, animaciones, optimización de imágenes
+
+✨ Autor
+
+Desarrollado por Isai Torres Saucedo.
